@@ -138,6 +138,30 @@
 
     <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
+    <script>
+        window.DEMO_KIT = {
+            kunciStorage: ["timerStats", "timerSettings"],
+            isiContoh() {
+                localStorage.setItem("timerStats", JSON.stringify({
+                    totalSessions: 4,
+                    totalMinutes: 110,
+                    history: [
+                        { date: "29 Nov 2026", time: "18:30", duration: 45 },
+                        { date: "29 Nov 2026", time: "17:00", duration: 25 },
+                        { date: "28 Nov 2026", time: "20:15", duration: 25 },
+                        { date: "28 Nov 2026", time: "14:00", duration: 15 }
+                    ]
+                }));
+
+                localStorage.setItem("timerSettings", JSON.stringify({
+                    sound: true,
+                    volume: 0.7,
+                    dark: false
+                }));
+            }
+        };
+    </script>
+    <script src="demo-kit.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

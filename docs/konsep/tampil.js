@@ -1,4 +1,3 @@
-
 // tampil.js — merender KONSEP menjadi halaman dan memeriksa aturan Tugas 7. Tidak perlu diubah.
 const $ = (s) => document.querySelector(s);
 const PRIORITAS = { wajib: 'Wajib ada', sebaiknya: 'Sebaiknya ada', belum: 'Belum perlu' };
